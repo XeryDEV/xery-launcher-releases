@@ -93,7 +93,7 @@ Der Launcher prüft beim Start auf neue Versionen und zeigt sie an. Die Installa
 - Bibliothek, Spielzeiten, Einstellungen und Savegame-Backups bleiben auf deinem PC unter `%APPDATA%\xery-launcher`.
 - API-Schlüssel werden verschlüsselt mit Windows-DPAPI gespeichert.
 - Daten exportieren und Konto löschen geht unter Einstellungen → Daten & Sicherheit.
-- Ausführliche Datenschutzerklärung: https://xerydev.github.io/xery-launcher-releases/datenschutz.html
+- Ausführliche Datenschutzerklärung: https://xerydev.github.io/xery-launcher-releases/privacy.html
 
 ## Bekannte Grenzen
 

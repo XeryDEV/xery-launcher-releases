@@ -74,7 +74,7 @@ German version: [README.de.md](README.de.md)
 1. Open the [latest release](https://github.com/XeryDEV/xery-launcher-releases/releases/latest).
 2. Download `Xery-Launcher-Setup-x.y.z.exe`. If the download stalls, use the ZIP file instead.
 3. Run the installer. It sets up the Start menu, optional autostart and uninstall.
-4. On first start the launcher uses the Midnight theme. You can change everything later.
+4. On first start the launcher is in English with the Midnight theme. You can switch to German and change everything later.
 
 **Windows warning:** the installers are currently **not code-signed**. Windows shows "Windows protected your PC" on first start. Click "More info" and then "Run anyway". Check the SHA-256 checksum from the release before you run the file.
 
@@ -95,7 +95,7 @@ The launcher checks for new versions on start and shows them. Updates are instal
 - Library, playtime, settings and savegame backups stay on your PC in `%APPDATA%\xery-launcher`.
 - API keys are stored encrypted with Windows DPAPI.
 - Export your data or delete your account under Settings → Data & security.
-- Full privacy policy: https://xerydev.github.io/xery-launcher-releases/datenschutz.html (German)
+- Full privacy policy: https://xerydev.github.io/xery-launcher-releases/privacy.html
 
 ## Known limits
 

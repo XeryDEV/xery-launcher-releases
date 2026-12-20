@@ -1,0 +1,1 @@
+# xery-launcher-releases

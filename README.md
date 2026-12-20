@@ -1,114 +1,116 @@
 # Xery Launcher
 
-Ein Launcher für Windows, der alle deine Spiele an einem Ort sammelt. Spiele aus Steam, GOG, Epic, Ubisoft, EA und Xbox kommen in eine Bibliothek, dazu Freunde, verschlüsselter Chat, Musik und Angebote.
+A Windows launcher that brings all your games into one library. Games from Steam, GOG, Epic, Ubisoft, EA and Xbox end up in one place, along with friends, an end-to-end encrypted chat, music and deals.
 
 **Website:** https://xerydev.github.io/xery-launcher-releases/
-**Download:** [Neueste Version](https://github.com/XeryDEV/xery-launcher-releases/releases/latest)
+**Download:** [Latest release](https://github.com/XeryDEV/xery-launcher-releases/releases/latest)
+
+German version: [README.de.md](README.de.md)
 
 ---
 
-## Was der Launcher kann
+## Features
 
-### Bibliothek
-- Import aus Steam, Epic, GOG, Ubisoft, EA und Xbox. Dazu eigene `.exe`-Dateien und ein GOG-Scan.
-- Cover, Beschreibung, Entwickler und Genres werden automatisch gefunden.
-- Suche, Favoriten, Tags, Sammlungen, Zufallsspiel und „Was soll ich spielen?“.
-- Spielzeit, Sitzungen, Backlog mit HowLongToBeat-Zeiten und Jahresrückblick.
-- Spiele verschieben, Speicherplatz-Übersicht, Desktop-Verknüpfungen.
+### Library
+- Import from Steam, Epic, GOG, Ubisoft, EA and Xbox, plus your own `.exe` files and a GOG scan.
+- Covers, descriptions, developers and genres are found automatically.
+- Search, favorites, tags, collections, random game and "What should I play?".
+- Playtime, sessions, a backlog with HowLongToBeat times and a year-end recap.
+- Move games, storage overview, desktop shortcuts.
 
-### Pro Spiel
-- Startoptionen wie bei Steam mit `%command%`, mehrere Startvarianten.
-- Eigenschaften: Admin-Start, Kompatibilitätsmodus, DPI, Priorität, Befehle vor und nach dem Spiel.
-- Controller-Belegung auf Tastatur und Maus, mit Vorlagen.
-- Mod-Profile, Cheat-Engine-Tables und Nexus Mods (Trending, Neu, Aktualisiert).
-- Savegame-Backups mit Wiederherstellung und Zeitmaschine. Optional Backup auf GitHub.
-- Achievements über Steam und RetroAchievements, mit Seltenheit der Erfolge.
-- Spiel-Röntgen, Frametime-Forensik, Config-Git mit Verlauf und Benchmark-Duell.
-- Screenshots mit F12, Clips mit Strg+Umschalt+F10.
+### Per game
+- Launch options like Steam with `%command%`, several launch variants.
+- Properties: run as admin, compatibility mode, DPI, priority, commands before and after the game.
+- Controller mapping to keyboard and mouse, with presets.
+- Mod profiles, Cheat Engine tables and Nexus Mods (trending, new, updated).
+- Savegame backups with restore and a time machine. Optional backup to GitHub.
+- Achievements via Steam and RetroAchievements, with rarity.
+- Game X-ray, frametime forensics, config git with history and a benchmark duel.
+- Screenshots with F12, clips with Ctrl+Shift+F10.
 
-### Oberfläche
-- Standard ist das Mitternacht-Design. Dazu Schwarz-Weiß, Neon, Glas, Terminal, Papier, AMOLED, Sonnenuntergang, Cyber und weitere Themes.
-- Eigene Akzentfarben, Schriften, Kachelgröße, Animationen, Hintergründe und Startanimationen.
-- Einstellungen in acht Kategorien mit Seitenleiste.
-- Big Picture für Fernseher und Controller, Mini-Modus und Tray.
-- Widgets, Benachrichtigungs-Center, Hotkey-Leiste im Spiel.
-- Deutsch und Englisch.
+### Interface
+- The default theme is Midnight. Also available: black and white, neon, glass, terminal, paper, AMOLED, sunset, cyber and more.
+- Custom accent colors, fonts, tile size, animations, backgrounds and start animations.
+- Settings sorted into eight categories with a side menu.
+- Big Picture mode for TV and controller, mini mode and tray.
+- Widgets, notification center, hotkey bar in games.
+- German and English.
 
-### Musik
-- Eigene MP3s mit Playlists.
-- Spotify (mit Premium-Konto) und Windows-Medien-Steuerung.
+### Music
+- Your own MP3s with playlists.
+- Spotify (Premium needed for playback control) and Windows media control.
 
-### Angebote
-- Steam- und GOG-Deals, Epic-Gratisspiele, Tiefstpreise und Keyshops.
-- Wunschliste mit Preisalarm.
+### Deals
+- Steam and GOG sales, Epic free games, lowest prices and key shops.
+- Wishlist with price alerts.
 
-### KI
-- Anbieter frei wählbar: Claude, ChatGPT, DeepSeek, Ollama oder jeder kompatible Dienst.
-- Eigener Schlüssel nötig. Ohne Schlüssel ist eine Web-KI nutzbar.
-- Wissensbasis mit deiner Bibliothek, KI-Tipps bei Problemen, Auto-Fix für Visual C++, DirectX und .NET.
+### AI
+- Choose your provider: Claude, ChatGPT, DeepSeek, Ollama or any compatible service.
+- Needs your own key. A web AI is available without a key.
+- Knowledge base built from your library, AI tips for problems, auto-fix for Visual C++, DirectX and .NET.
 
-### Freunde und Community (mit Konto)
-- Freundesliste mit Live-Status und dem laufenden Spiel. Unsichtbar-Modus möglich.
-- Ende-zu-Ende verschlüsselter Chat. Gruppen bis 20 Personen mit eigenem Sprachkanal.
-- Listen-Along (eigene Musik gemeinsam hören) und Watch-Party (Videos synchron schauen).
-- Mini-Spiele im Chat: Zeichnen & Raten, Quiz, Tic-Tac-Toe, Vier gewinnt.
-- Stories (24 Stunden), Umfragen, Wichteln mit Wunschliste, Freizeit-Kalender, Kudos.
-- Gruppen-Fotoalbum mit Jahresrückblick.
-- Dateien direkt von PC zu PC senden, ohne Größenlimit, solange beide online sind.
-- Turniere, Challenges, Screenshot der Woche, Feed mit Likes.
-- Cloud-Sync der Bibliothek und Einstellungen zwischen deinen PCs.
+### Friends and community (account needed)
+- Friends list with live status and the game you are playing. Invisible mode available.
+- End-to-end encrypted chat. Groups up to 20 people with their own voice channel.
+- Listen-along (listen to your own music together) and watch party (watch videos in sync).
+- Mini-games in chat: Draw & Guess, quiz, tic-tac-toe, connect four.
+- Stories (24 hours), polls, secret santa with wish lists, free-time calendar, kudos.
+- Group photo album with a year-end recap.
+- Send files directly from PC to PC, no size limit, as long as both are online.
+- Tournaments, challenges, screenshot of the week, feed with likes.
+- Cloud sync of library and settings between your PCs.
 
-### Handy-App
-- Xery Mobile für Android: Freunde, Chat, Feed, Angebote, Wunschliste.
-- Spiele am PC vom Handy aus starten. Verknüpfung per Code, Installation per QR-Code.
+### Mobile app
+- Xery Mobile for Android: friends, chat, feed, deals, wish list.
+- Start games on your PC from your phone. Link with a code, install with a QR code.
 
-### Stream
-- OBS-Overlay mit Spiel, Spielzeit, Musik, Achievements und Sprachkanal.
+### Streaming
+- OBS overlay with game, playtime, music, achievements and voice channel.
 
 ---
 
 ## Installation
 
-1. [Neueste Version](https://github.com/XeryDEV/xery-launcher-releases/releases/latest) öffnen.
-2. `Xery-Launcher-Setup-x.y.z.exe` herunterladen. Alternativ die ZIP-Datei nehmen, falls der Download hängt.
-3. Installer starten. Er richtet Startmenü, optional Autostart und die Deinstallation ein.
-4. Beim ersten Start stellt der Launcher das Design und die Sprache ein. Alles lässt sich später ändern.
+1. Open the [latest release](https://github.com/XeryDEV/xery-launcher-releases/releases/latest).
+2. Download `Xery-Launcher-Setup-x.y.z.exe`. If the download stalls, use the ZIP file instead.
+3. Run the installer. It sets up the Start menu, optional autostart and uninstall.
+4. On first start the launcher uses the Midnight theme. You can change everything later.
 
-**Windows-Warnung:** Die Installer sind aktuell **nicht signiert**. Windows zeigt deshalb beim Start „Windows hat den PC geschützt“. Klick auf „Weitere Informationen“ und dann „Trotzdem ausführen“. Prüfe vorher die SHA-256-Prüfsumme aus dem Release.
+**Windows warning:** the installers are currently **not code-signed**. Windows shows "Windows protected your PC" on first start. Click "More info" and then "Run anyway". Check the SHA-256 checksum from the release before you run the file.
 
-## Voraussetzungen
+## Requirements
 
-- Windows 10 oder 11, 64 Bit.
-- Für Konto und Freunde eine Internetverbindung.
-- Für manche Funktionen zusätzlich: Steam-Web-API-Key (Achievement-Quoten), eigener KI-Schlüssel, Spotify-Premium für Wiedergabesteuerung.
+- Windows 10 or 11, 64-bit.
+- An internet connection for accounts and friends.
+- Some features need more: a Steam Web API key (achievement rarity), your own AI key, Spotify Premium for playback control.
 
 ## Updates
 
-Der Launcher prüft beim Start auf neue Versionen und zeigt sie an. Die Installation läuft über das Setup. Jede Version wird mit einer SHA-256-Prüfsumme geprüft, bevor sie installiert wird.
+The launcher checks for new versions on start and shows them. Updates are installed through the setup. Each version is verified with a SHA-256 checksum before it is installed.
 
-## Konto und Datenschutz
+## Account and privacy
 
-- Ohne Konto funktioniert die Bibliothek mit allen lokalen Funktionen.
-- Mit Konto liegen Freundesliste, Profil und Nachrichten auf dem Server. Nachrichten sind Ende-zu-Ende verschlüsselt, der Betreiber kann sie nicht lesen.
-- Bibliothek, Spielzeiten, Einstellungen und Savegame-Backups bleiben auf deinem PC unter `%APPDATA%\xery-launcher`.
-- API-Schlüssel werden verschlüsselt mit Windows-DPAPI gespeichert.
-- Daten exportieren und Konto löschen geht unter Einstellungen → Daten & Sicherheit.
-- Ausführliche Datenschutzerklärung: https://xerydev.github.io/xery-launcher-releases/datenschutz.html
+- Without an account, the library and all local features work.
+- With an account, the friends list, profile and messages are stored on the server. Messages are end-to-end encrypted, the operator cannot read them.
+- Library, playtime, settings and savegame backups stay on your PC in `%APPDATA%\xery-launcher`.
+- API keys are stored encrypted with Windows DPAPI.
+- Export your data or delete your account under Settings → Data & security.
+- Full privacy policy: https://xerydev.github.io/xery-launcher-releases/datenschutz.html (German)
 
-## Bekannte Grenzen
+## Known limits
 
-- Achievements gibt es nur für Steam und RetroAchievements. GOG Galaxy, Switch, Xbox 360 und PS3 haben keine offene Schnittstelle.
-- Spotify-Wiedergabe braucht Premium. Web-Dienste wie Spotify im Browser lassen sich nicht einbetten.
-- Listen-Along teilt nur eigene Musik.
-- Umfragen und Stories sind nicht Ende-zu-Ende verschlüsselt, der Server zählt die Stimmen.
-- YouTube-Videos in der Watch-Party lassen sich manchmal nicht einbetten. Dann hilft „Ganze Seite laden“.
-- Die Installer sind aktuell nicht signiert.
+- Achievements work only for Steam and RetroAchievements. GOG Galaxy, Switch, Xbox 360 and PS3 do not offer an open interface.
+- Spotify playback needs Premium. Browser-based services such as Spotify web cannot be embedded.
+- Listen-along shares only your own music.
+- Polls and stories are not end-to-end encrypted, the server counts the votes.
+- Some YouTube videos cannot be embedded in the watch party. "Load full page" helps then.
+- The installers are currently not code-signed.
 
-## Fragen und Probleme
+## Questions and problems
 
-- Fehler oder Wünsche: über die Issues dieses Repos.
-- Häufige Fragen: https://xerydev.github.io/xery-launcher-releases/faq.html
+- Bugs and feature requests: use the Issues of this repository.
+- Frequently asked questions: https://xerydev.github.io/xery-launcher-releases/faq.html
 
-## Impressum
+## Imprint
 
-[Name, Anschrift und Kontakt fehlen noch.]
+[Name, address and contact are still missing.]
